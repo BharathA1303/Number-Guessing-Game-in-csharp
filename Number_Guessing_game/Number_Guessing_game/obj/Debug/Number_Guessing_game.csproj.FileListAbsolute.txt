@@ -1,0 +1,6 @@
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\bin\Debug\Number_Guessing_game.exe.config
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\bin\Debug\Number_Guessing_game.exe
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\bin\Debug\Number_Guessing_game.pdb
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\obj\Debug\Number_Guessing_game.csprojResolveAssemblyReference.cache
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\obj\Debug\Number_Guessing_game.exe
+D:\.NET AND SQL\.NET\CSHARP\Number_Guessing_game\Number_Guessing_game\obj\Debug\Number_Guessing_game.pdb
